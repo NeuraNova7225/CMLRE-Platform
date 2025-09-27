@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: cmlre-platform
+  labels:
+    name: cmlre-platform
+    app: cmlre
